@@ -23,7 +23,3 @@ backlog - other branches that are candidates to getting into the testnet branch 
 ## Лицензия
 
 Проект распространяется под лицензией **MIT**. См. файл [LICENSE](LICENSE).
-
-## Контакты
-
-- Issues: [github.com/blks-org/bl-network/issues](https://github.com/blks-org/bl-network/issues)
